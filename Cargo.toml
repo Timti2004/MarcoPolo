@@ -1,0 +1,18 @@
+[package]
+name = "marco-polo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Parallel directory traversal
+jwalk = "0.8"
+# Fast, lock-free channels
+crossbeam-channel = "0.5"
+# Parallel iterators for searching
+rayon = "1.8"
+# Fast string/byte operations (substring search)
+bstr = "1.7"
+# High-performance locking (preparing for Milestone 2)
+parking_lot = "0.12"
+# Fast hashing
+ahash = "0.8"
